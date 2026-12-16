@@ -15,7 +15,7 @@
    Lumigan indications (slide 19 only names the brands). Marked (bank) in the notes.
    Not used: Latisse strength (slide 19 prints 0.3%, the handout 0.03%).
    ========================================================================== */
-TOPICS.push({id:'dglau', name:'DEENT lab: glaucoma', prof:'Dr. Lahoud', cite:'Lam_Glaucoma.pdf', subs:[
+TOPICS.push({id:'dglau', name:'DEENT lab: glaucoma', prof:'Dr. Lahoud', cite:'Lam_Glaucoma.pdf', label:'Dr. Lam glaucoma deck', subs:[
   {id:'pres', name:'Open-angle glaucoma: presentation and goal', cite:'slides 12–14, 91–92'},
   {id:'drugs', name:'Drug classes, dosing and cautions', cite:'slides 18–21, 31–34, 41–44, 51–53, 57, 62–63, 69'},
   {id:'tech', name:'Eye drop technique, spacing and order', cite:'slides 22, 35, 71–75, 83'},

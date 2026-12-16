@@ -68,5 +68,5 @@ const COURSE = {
           citeLectures:{}, citeBareMap:{},
           explainTerms:[], harvestMasks:[]},
 
-  kit: {core: '64302e2ff0831c225b8fcf576cc3ef60f03a001b'},
+  kit: {core: '15d9587'},   // exam-drill-kit pull request #119 (design check); set to its merge commit when it merges
 };
