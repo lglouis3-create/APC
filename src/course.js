@@ -68,5 +68,5 @@ const COURSE = {
           citeLectures:{}, citeBareMap:{},
           explainTerms:[], harvestMasks:[]},
 
-  kit: {core: '15d9587'},   // exam-drill-kit pull request #119 (design check); set to its merge commit when it merges
+  kit: {core: '6d82f4c'},   // lglouis3-create/exam-drill-kit main after pull request #119 (design check fixes)
 };
