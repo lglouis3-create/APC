@@ -11,7 +11,7 @@
    boundary at exactly 12 years, isotretinoin as a severe first-line choice,
    acne prevalence figures.
    ========================================================================== */
-TOPICS.push({id:'dacne', name:'DEENT lab: acne', prof:'Dr. Lahoud', cite:'Patel_Acne-Therapeutics-Student.pdf', subs:[
+TOPICS.push({id:'dacne', name:'DEENT lab: acne', prof:'Dr. Lahoud', cite:'Patel_Acne-Therapeutics-Student.pdf', label:'Dr. Patel acne deck', subs:[
   {id:'assess', name:'Assessing severity and self-care candidacy', cite:'slides 7–8, 10, 17–18'},
   {id:'path', name:'Mild, moderate and severe pathway', cite:'slides 20, 40–41'},
   {id:'otc', name:'OTC products and counseling', cite:'slides 19, 23–29, 42'},

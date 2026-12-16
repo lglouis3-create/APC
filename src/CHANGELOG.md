@@ -1,5 +1,13 @@
 # Change log
 
+## 2026-12-16 (easier to use on a phone)
+- After an answer, each explanation starts beside its ✓ or ✗, and Next question stays on screen while you read.
+- The tab bar shows Topics, Quiz, Exam sim, Diagrams and Guides; the other tabs are under More.
+- Filter chips, Start buttons and Switch are larger to tap.
+- The keyboard outline and the green and amber text are darker and easier to read.
+- Each topic is labelled by its week and deck instead of a file name.
+- What's new is one line until you open it.
+
 ## 2026-11-23 (guide layouts)
 - The prescription requirements are nested layers, the error key is a station list, and severity levels are ladders.
 

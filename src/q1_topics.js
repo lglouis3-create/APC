@@ -4,7 +4,7 @@
    for the error key EOOR-Answer-Key.pdf (q2_eoor.js).
    ========================================================================== */
 const TOPICS = [
- {id:'starl', name:'★ Likely on the exam: Dr. Lahoud', prof:'Dr. Lahoud', open:true, cite:'Intro-to-Dispensing.pdf, EOOR-Answer-Key.pdf and the Week 14 DEENT lab', subs:[
+ {id:'starl', name:'★ Likely on the exam: Dr. Lahoud', prof:'Dr. Lahoud', open:true, cite:'Intro-to-Dispensing.pdf, EOOR-Answer-Key.pdf and the Week 14 DEENT lab', label:'Intro to Dispensing deck, error key and the Week 14 DEENT lab', subs:[
   {id:'rx', name:'Prescription review and errors', cite:'Intro-to-Dispensing.pdf slides 29–39, 43–44; EOOR-Answer-Key.pdf'},
   {id:'law', name:'Requirements, refills, expiration', cite:'Intro-to-Dispensing.pdf slides 15–27'},
   {id:'deent', name:'DEENT lab', cite:'DEENT-Lab-Deck.pdf, Patel and Lam decks, Ophthalmic-Review-Key.pdf'}]},
@@ -16,10 +16,10 @@ const TOPICS = [
   {id:'sort', name:'Sort the sentences of the call', cite:'APC-III-Week-11-OSCE-Prep_2026.pdf (SBAR review: components; Background vs Assessment)'},
   {id:'flaw', name:'Spot the flaw in a written SBAR', cite:'APC-III-Week-11-OSCE-Prep_2026.pdf; Intro-to-Dispensing.pdf slide 39'},
   {id:'case', name:'Case reasoning: error, owner and complete SBAR', cite:'EOOR-Answer-Key.pdf; Intro-to-Dispensing.pdf slides 18–22, 27, 38–39'}]},
- {id:'sbarp', name:'Practice: SBAR for vaccine recommendations', prof:'Dr. Parsons', open:false, cite:'Immunizations-Pre-Lab.pdf slides 20–23; 9/21 transcript; AAFP 2026 schedule', subs:[
+ {id:'sbarp', name:'Practice: SBAR for vaccine recommendations', prof:'Dr. Parsons', open:false, cite:'Immunizations-Pre-Lab.pdf slides 20–23; 9/21 transcript; AAFP 2026 schedule', label:'Immunizations pre-lab slides 20–23, the 9/21 lecture and the AAFP 2026 schedule', subs:[
   {id:'sort', name:'Sort the vaccine SBAR', cite:'Immunizations-Pre-Lab.pdf slides 20–22; 9/21 transcript (T)'},
   {id:'rec', name:'Assessment and recommendation from the AAFP tables', cite:'AAFP-Adult-Schedule-2026.pdf Table 2, Notes and Appendix'}]},
- {id:'aafpcase', name:'Practice: read the AAFP chart', prof:'Dr. Parsons', open:false, cite:'AAFP-Adult-Schedule-2026.pdf Tables 1 and 2 and Appendix', subs:[
+ {id:'aafpcase', name:'Practice: read the AAFP chart', prof:'Dr. Parsons', open:false, cite:'AAFP-Adult-Schedule-2026.pdf Tables 1 and 2 and Appendix', label:'AAFP 2026 adult schedule · Tables 1 and 2 and Appendix', subs:[
   {id:'t1', name:'Table 1: by age', cite:'AAFP-Adult-Schedule-2026.pdf Table 1 (page 2)'},
   {id:'t2', name:'Table 2: by condition', cite:'AAFP-Adult-Schedule-2026.pdf Table 2 (page 3)'},
   {id:'app', name:'Appendix: contraindications and precautions', cite:'AAFP-Adult-Schedule-2026.pdf Appendix (pages 9–10)'}]},
@@ -29,7 +29,7 @@ const TOPICS = [
   {id:'eye', name:'Ophthalmic: self-care and conjunctivitis', cite:'Lam_OphthalmicDisorders.pdf slides 11, 28, 29'},
   {id:'glau', name:'Glaucoma: drug choice and review', cite:'Lam_Glaucoma.pdf slides 32, 34, 44, 69, 72, 73, 90'}]},
  {id:'dispensing', name:'Intro to Dispensing: prescription validity and review', prof:'Dr. Lahoud', open:false,
-  cite:'Week 2: Intro-to-Dispensing.pdf and the 8/24 transcript',
+  cite:'Week 2: Intro-to-Dispensing.pdf and the 8/24 transcript', label:'Week 2 · Intro to Dispensing deck and the 8/24 lecture',
   subs:[
    {id:'mup',     name:'Medication use process and errors',      cite:'slides 5–10'},
    {id:'who',     name:'Who can write a prescription',           cite:'slides 13–14'},
@@ -41,26 +41,26 @@ const TOPICS = [
    {id:'errors',  name:'Error types and corrections',            cite:'slides 38–39'},
    {id:'counsel', name:'Counseling and the 3 prime questions',   cite:'slides 41–45'}]},
  {id:'eoor', name:'Errors and omissions lab (Week 2) and TOSCE drug list', prof:'Dr. Lahoud',
-  cite:'EOOR-Answer-Key.pdf and TOSCE-Study-Guide.pdf',
+  cite:'EOOR-Answer-Key.pdf and TOSCE-Study-Guide.pdf', label:'Errors and omissions answer key and TOSCE study guide',
   subs:[
    {id:'spot', name:'Find the error in a filled prescription', cite:'EOOR key, stations 1–13'},
    {id:'fix',  name:'Who fixes it and how',                    cite:'EOOR key; Intro-to-Dispensing.pdf slide 39'},
    {id:'drugs',name:'Drugs in the TOSCE list',                 cite:'TOSCE-Study-Guide.pdf p. 2'}]},
  {id:'otc', name:'OTC self-care: insect stings and head lice', prof:'Dr. Parsons',
-  cite:'Week 3: OTC-Insect-Bites-Pediculosis.pdf and APhA-Insect-Excerpt.pdf',
+  cite:'Week 3: OTC-Insect-Bites-Pediculosis.pdf and APhA-Insect-Excerpt.pdf', label:'Week 3 · insect bites and lice deck and the APhA excerpt',
   subs:[
    {id:'ppcp',   name:'Patient care process, SCHOLAR-MAC and SOAP', cite:'slides 4–11'},
    {id:'refer',  name:'When to refer',                              cite:'slides 14–17, 21–22'},
    {id:'sting',  name:'Insect stings and OTC products',             cite:'slides 18–28'},
    {id:'lice',   name:'Head lice',                                  cite:'slides 29–34'}]},
  {id:'poct', name:'Physical assessment and point-of-care testing', prof:'Dr. Parsons',
-  cite:'Week 5: POCT-Physical-Assessment.pdf',
+  cite:'Week 5: POCT-Physical-Assessment.pdf', label:'Week 5 · physical assessment and point-of-care testing deck',
   subs:[
    {id:'vitals', name:'Pulse, respirations, blood pressure, temperature, oximetry', cite:'slides 28–42'},
    {id:'swab',   name:'Specimen collection',                                       cite:'slides 45–51'},
    {id:'tests',  name:'Choosing and using a test',                                 cite:'slides 54–60'}]},
  {id:'imm', name:'Immunizations', prof:'Dr. Parsons',
-  cite:'Week 6: Immunizations-Pre-Lab.pdf, AAFP-Adult-Schedule-2026.pdf and the 9/21 transcript',
+  cite:'Week 6: Immunizations-Pre-Lab.pdf, AAFP-Adult-Schedule-2026.pdf and the 9/21 transcript', label:'Week 6 · immunizations pre-lab, AAFP 2026 schedule and the 9/21 lecture',
   subs:[
    {id:'sched',  name:'Using the AAFP schedule',            cite:'slides 4–17; AAFP schedule'},
    {id:'vax',    name:'Vaccine recommendations and doses',  cite:'AAFP schedule Notes'},
@@ -68,7 +68,7 @@ const TOPICS = [
    {id:'sbar',   name:'SBAR and talking with patients',     cite:'slides 19–23'},
    {id:'hes',    name:'Vaccine hesitancy and Ask-Tell-Ask', cite:'slides 27–36'}]},
  {id:'deent', name:'DEENT lab: QuEST/SCHOLAR-MAC', prof:'Dr. Lahoud',
-  cite:'Week 14: DEENT-Lab-Deck.pdf and the 11/16 transcript',
+  cite:'Week 14: DEENT-Lab-Deck.pdf and the 11/16 transcript', label:'Week 14 · DEENT lab deck and the 11/16 lecture',
   subs:[
    {id:'quest', name:'QuEST/SCHOLAR-MAC for an OTC acne patient', cite:'Week 14 deck'}]},
 ];

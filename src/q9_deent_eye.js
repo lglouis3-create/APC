@@ -15,7 +15,7 @@
    viral conjunctivitis to symptomatic care and referral (slides 28, 34). The
    items here follow the drill.
    ========================================================================== */
-TOPICS.push({id:'deye', name:'DEENT lab: dry eye and conjunctivitis', prof:'Dr. Lahoud', cite:'Lam_OphthalmicDisorders.pdf', subs:[
+TOPICS.push({id:'deye', name:'DEENT lab: dry eye and conjunctivitis', prof:'Dr. Lahoud', cite:'Lam_OphthalmicDisorders.pdf', label:'Dr. Lam ophthalmic disorders deck', subs:[
   {id:'dedx', name:'Dry eye: causes, presentation and referral', cite:'slides 6–11'},
   {id:'dert', name:'Dry eye: goals, non-drug measures and products', cite:'slides 9–21'},
   {id:'cjdx', name:'Conjunctivitis: telling the types apart', cite:'slides 28–31'},

@@ -14,7 +14,7 @@
    Not keyed: doses of biologics and cyclosporine, PASI/DLQI scoring, epidermal
    turnover multiples.
    ========================================================================== */
-TOPICS.push({id:'dscaly', name:'DEENT lab: scaly dermatoses and psoriasis', prof:'Dr. Lahoud', cite:'Patel_Scaly-Dermatoses-Therapeutics-Student.pdf', subs:[
+TOPICS.push({id:'dscaly', name:'DEENT lab: scaly dermatoses and psoriasis', prof:'Dr. Lahoud', cite:'Patel_Scaly-Dermatoses-Therapeutics-Student.pdf', label:'Dr. Patel scaly dermatoses deck', subs:[
  {id:'sort', name:'Dandruff, seborrheic dermatitis or psoriasis', cite:'slides 6–8, 11–13'},
  {id:'otc', name:'OTC products, counseling and referral', cite:'slides 7, 9, 16, 18'},
  {id:'sev', name:'Psoriasis severity and non-drug measures', cite:'slides 24, 26, 31, 33–34'},

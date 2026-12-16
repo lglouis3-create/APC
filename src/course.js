@@ -68,5 +68,5 @@ const COURSE = {
           citeLectures:{}, citeBareMap:{},
           explainTerms:[], harvestMasks:[]},
 
-  kit: {core: '64302e2ff0831c225b8fcf576cc3ef60f03a001b'},
+  kit: {core: '6d82f4c'},   // lglouis3-create/exam-drill-kit main after pull request #119 (design check fixes)
 };

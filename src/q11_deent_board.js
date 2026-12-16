@@ -12,7 +12,7 @@
    answer key.
    ========================================================================== */
 TOPICS.push({id:'dboard', name:'DEENT lab: Which is which (ophthalmic review)', prof:'Dr. Lahoud',
-  cite:'Ophthalmic-Review-Key.pdf',
+  cite:'Ophthalmic-Review-Key.pdf', label:'Ophthalmic review answer key',
   subs:[
    {id:'present', name:'Presentation and treatment approach', cite:'Ophthalmic-Review-Key.pdf rows 1-2'},
    {id:'nondrug',  name:'Compresses and non-drug measures',     cite:'Ophthalmic-Review-Key.pdf rows 3-4'},

@@ -13,7 +13,7 @@
    - Slide 17 dates the example prescription 09/07/2026 and slide 19 dates the
      same prescription 10/27/2025.
    ========================================================================== */
-TOPICS.push({id:'week4', name:'Week 4: day in the life (Dr. Lahoud)', prof:'Dr. Lahoud', open:false, cite:'APC_III_Week_4_Slides.pdf and the Week 4 narration', subs:[
+TOPICS.push({id:'week4', name:'Week 4: day in the life (Dr. Lahoud)', prof:'Dr. Lahoud', open:false, cite:'APC_III_Week_4_Slides.pdf and the Week 4 narration', label:'Week 4 slides and narration', subs:[
   {id:'rxsafe', name:'Prescription verification takeaways', cite:'APC_III_Week_4_Slides.pdf slides 6–9'},
   {id:'dates', name:'Prescription expiration and Use Before dates', cite:'APC_III_Week_4_Slides.pdf slides 11–14'},
   {id:'sbarcall', name:'The provider SBAR call', cite:'APC_III_Week_4_Slides.pdf slides 16–20'}]});
