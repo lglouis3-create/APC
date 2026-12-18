@@ -69,5 +69,5 @@ const COURSE = {
           explainTerms:[], harvestMasks:[]},
 
   features: {theme: {version: 'v1'}},   // dark mode, switched on 2026-12-16 on Louis's yes (design check fix 7)
-  kit: {core:'56bc260'},   // lglouis3-create/exam-drill-kit main after pull request #20 (theme)
+  kit: {core:'3f54220'},   // lglouis3-create/exam-drill-kit main after pull request #127 (exam filter; design polish #126)
 };

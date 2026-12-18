@@ -1,5 +1,10 @@
 # Change log
 
+## 2026-12-18 (small design touches)
+
+- On a phone the header fits on one row, arrows are drawn, and buttons give a small press.
+- Note boxes have a full outline instead of a stripe down one side.
+
 ## 2026-12-16 (dark mode)
 
 - Dark mode: pick Match device, Light or Dark next to Switch, or in Settings.
